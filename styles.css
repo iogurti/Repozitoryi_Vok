@@ -1,0 +1,27 @@
+#elem1 {
+    position: absolute;
+	top: 190px;
+	left: 20px;
+
+	width: 10px;
+	height: 10px;
+	border: 1px solid red;
+}
+#elem2 {
+	position: absolute;
+	top: 210px;
+	left: 40px;
+	
+	width: 10px;
+	height: 10px;
+	border: 1px solid green;
+}
+#elem3 {
+    position: absolute;
+	top: 230px;
+	left: 60px;
+
+	width: 10px;
+	height: 10px;
+	border: 1px solid blue;
+}
