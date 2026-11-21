@@ -137,6 +137,24 @@ conteiner{
     margin: 2px;
 }
 
+.pink_1{
+    background-color: pink;
+    border: 2px solid rgb(134, 80, 124);
+    padding: 5px;
+    margin: 2px;
+}
+.pink_2{
+    background-color: pink;
+    border: 2px solid rgb(134, 80, 124);
+    padding: 10px 5px 10px 5px;
+    margin: 2px;
+}
+.pink_3{
+    background-color: pink;
+    border: 2px solid rgb(134, 80, 124);
+    padding: 20px 5px 20px 5px;
+    margin: 2px;
+}
 #start{
     justify-content: flex-start;
     width: 200px;
@@ -179,4 +197,32 @@ conteiner{
 #column-reverse{
     display: inline-flex;
     flex-direction: column-reverse;
+}
+
+#strech{
+    display: flex;
+    align-items: stretch;
+    width: 100px;
+    height: 100px;
+}
+
+#flex-start{
+    display: flex;
+    align-items: flex-start;
+    width: 100px;
+    height: 100px;
+}
+
+#flex-end{
+    display: flex;
+    align-items: flex-end;
+    width: 100px;
+    height: 100px;
+}
+
+#center{
+    display: flex;
+    align-items: center;
+    width: 100px;
+    height: 100px;
 }
