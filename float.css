@@ -1,0 +1,121 @@
+div {
+	width: 400px;
+	text-align: justify;
+}
+img {
+	float: left;
+}
+
+.paw{
+    float: right;
+}
+
+.N {
+	width: 400px;
+	border: 1px solid red;
+	text-align: justify;
+    margin: 10px;
+}
+.text {
+	margin-left: 30px;
+	border: 1px solid green;
+}
+.img {
+	float: left;
+	opacity: 0.5;
+}
+
+
+.n192 {
+	margin-left: 30px;
+	padding-left: 30px;
+	border: 1px solid green;
+}
+
+.Nn193 {
+	border: 1px solid red;
+	text-align: justify;
+}
+.n193 {
+	border: 1px solid green;
+}
+
+.Nn194 {
+	border: 1px solid red;
+    height: 100px;
+}
+
+.N194 {
+	float: right;
+}
+
+.top{
+    height: 300px;
+}
+
+.parent {
+	border: 1px solid red;
+}
+.parent img {
+	float: left;
+}
+
+.clearfix {
+	clear: both;
+}
+
+.child {
+	float: right;
+	width: 150px;
+	height: 100px;
+	border: 1px solid green;
+    margin: 20px;
+}
+
+.parent1 {
+	border: 1px solid rgb(0, 0, 0);
+	text-align: justify;
+}
+
+.parent2 {
+    width: 800px;
+    padding: 20px;
+    margin: 0 auto;
+    border: 1px solid black;
+    text-align: justify;
+}
+
+.child1 {
+    float: right;
+    width: 130px;
+    height: 70px;
+    margin-top: 20px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    text-align: center;
+    border: 1px solid green;
+}
+
+.parent3 {
+    padding: 20px;
+    border: 1px solid black;
+    width: auto;
+}
+
+.child2 {
+    float: left;
+    width: 100px;
+    height: 50px;
+    margin: 0 10px;
+    text-align: center;
+    border: 1px solid green;
+}
+
+.child3 {
+    float: right;
+    width: 100px;
+    height: 50px;
+    margin: 0 10px;
+    text-align: center;
+    border: 1px solid green;
+}
