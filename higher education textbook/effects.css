@@ -1,0 +1,612 @@
+body{
+    margin: 40px;
+}
+
+#elem1 {
+    background: white;
+    border: 1px solid red;
+    width: 300px;
+    height: 100px;
+    transition: background 1s ease-out;
+}
+
+#elem1:hover {
+    background: red;
+}
+
+
+#elem2 {
+    background: white;
+    border: 1px solid red;
+    width: 300px;
+    height: 100px;
+    transition: background 1s ease-out;
+    color: red;
+}
+#elem2:hover {
+    color: white;
+    background: red;
+}
+
+#elem3 {
+    background: white;
+    border: 1px solid red;
+    width: 300px;
+    height: 100px;
+    transition: all 1s ease-out;
+}
+#elem3:hover {
+    width: 100%;
+}
+#elem4 {
+    background: white;
+    border: 1px solid red;
+    width: 300px;
+    height: 100px;
+    transition: all 1s ease-out;
+}
+#elem4:hover {
+    width: 70%;
+    margin-left: 10%;
+}
+#elem5 {
+    background: white;
+    border: 1px solid red;
+    width: 300px;
+    height: 100px;
+    transition: all 1s ease-out 2s;
+}
+
+#elem5:hover {
+    width: 70%;
+}
+#elem6 {
+    background: white;
+    border: 1px solid red;
+    width: 300px;
+    height: 100px;
+    transition: width 3s cubic-bezier(.20, -0.4, 0, .81);
+}
+#elem6:hover {
+    width: 90%;
+}
+
+#input1 {
+    width: 300px;
+    height: 30px;
+    padding: 0 5px;
+    border: 1px solid black;
+    border-radius: 2px;
+    box-sizing: border-box;
+    transition: all 1s ease-out;
+}
+
+#input1:focus {
+    width: 500px;
+    border: 1px solid blue;
+    color: blue;
+    outline: none;
+}
+
+#input2 {
+    width: 300px;
+    height: 30px;
+    padding: 0 5px;
+    border: 1px solid black;
+    border-radius: 2px;
+    box-sizing: border-box;
+    transition: all 1s ease-out;
+}
+
+#input2:focus {
+    border: 1px solid blue;
+    box-shadow: 0 0 5px blue;
+    color: blue;
+    outline: none;
+}
+
+#cub {
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+    animation: anim 4s infinite;
+}
+@keyframes anim{
+    0% {
+        margin-left: 3px;
+    }
+    100% {
+        margin-left: 500px;
+    }
+}
+
+#cub1 {
+    width: 200px;
+    height: 200px;
+    border: 1px solid red;
+    animation: anim1 4s infinite;
+}
+@keyframes anim1{
+    0% {
+        background: white;
+    }
+    100% {
+        background: red;
+    }
+}
+
+#cub2 {
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+    position: absolute;
+    animation: anim2 8s linear infinite;
+    background-color: black;
+}
+@keyframes anim2{
+    0% {
+        left: 300px;
+        top: 0;
+    }
+    25% {
+        left: 600px;
+        top: 0;
+    }
+    50% {
+        left: 600px;
+        top: 300px;
+    }
+    75% {
+        left: 300px;
+        top: 300px;
+    }
+    100% {
+        left: 300px;
+        top: 0;
+    }
+}
+
+#cub3 {
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+    position: absolute;
+    animation: anim3 8s linear infinite, anim4 2s linear infinite;
+}
+
+@keyframes anim3{
+    0% {
+    left: 301px;
+    top: 301px;
+}
+25% {
+    left: 601px;
+    top: 301px;
+}
+50% {
+    left: 601px;
+    top: 601px;
+}
+75% {
+    left: 301px;
+    top: 601px;
+}
+100% {
+    left: 301px;
+    top: 301px;
+}
+}
+@keyframes anim4{
+0% {
+    background: white;
+}
+50% {
+    background: red;
+}
+100% {
+    background: white;
+}
+}
+
+#cub4 {
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+    animation: anim5 2s infinite alternate;
+}
+@keyframes anim5{
+    0% {
+    margin-left: 0%;
+}
+100% {
+    margin-left: 50%;
+}
+}
+#elem {
+    width: 50px;
+    height: 50px;
+    border: 1px solid red;
+	animation: anim 4s ease 5s;
+}
+
+#ele1 {
+    height: 50px;
+    border: 1px solid red;
+    animation: ani 2s ease infinite alternate;
+    animation-play-state: paused;
+    margin-bottom: 40px;
+}
+@keyframes ani{
+    0% {
+    width: 10%;
+}
+100% {
+    width: 100%;
+}
+}
+
+#ele1:hover{
+    animation-play-state: running;
+}
+
+#ele2 {
+    height: 50px;
+    border: 1px solid red;
+    animation: ani1 2s ease alternate infinite;
+    animation-play-state: paused;
+    
+}
+#start {
+    width: 50px;
+    height: 50px;
+    border: 1px solid green;
+    margin-bottom: 30px;
+}
+@keyframes ani1{
+    0% {
+    width: 50px;
+}
+100% {
+    width: 100%;
+}
+}
+#start:hover ~ #ele2 {
+    animation-play-state: running;
+}
+
+
+#wrapper {
+    margin: 0 auto;
+    width: 220px;
+    height: 220px;
+    border: 1px solid red;
+    position: relative;
+}
+#ball {
+    background: red;
+    width: 20px;
+    height: 20px;
+    border-radius: 10px;
+    position: absolute;
+    animation: bouncing 5s infinite;
+}
+@keyframes bouncing{
+    40%, 70%, 90% {
+    animation-timing-function: ease-out;
+    bottom: 0;
+}
+0% {
+    bottom: 200px;
+    left: 0;
+    animation-timing-function: ease-in;
+}
+55% {
+    bottom: 50px;
+    animation-timing-function: ease-in;
+}
+80% {
+    bottom: 25px;
+    animation-timing-function: ease-in;
+}
+95% {
+    bottom: 10px;
+    animation-timing-function: ease-in;
+}
+100% {
+    left: 110px;
+    bottom: 0;
+    animation-timing-function: ease-out;
+}
+}
+
+#rot {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+body:hover #rot {
+    transform: rotate(45deg);
+}
+
+#scale {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+body:hover #scale {
+    transform: scale(1.5);
+}
+
+#skew {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+body:hover #skew {
+    transform: skew(45deg);
+}
+
+#tran1 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+body:hover #tran1 {
+    transform: translateX(50px);
+}
+
+#tran2 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+}
+
+body:hover #tran2 {
+    transform: translate(-50px, -50px);
+}
+
+#menu {
+    display: flex;
+}
+#menu a {
+    padding: 15px;
+    margin: 3px;
+    color: blue;
+    text-decoration: none;
+    border: 1px solid blue;
+    background: white;
+    transition: transform 1s;
+    transform: skew(-7deg);
+}
+
+#menu a:hover, #menu a.active {
+    transform: rotate(10deg) scale(1.1);
+}
+
+
+#menu1 {
+    display: flex;
+    transform: rotate(-5deg);
+    transform-origin: top right;
+}
+#menu1 a {
+    padding: 15px;
+    margin: 3px;
+    color: blue;
+    text-decoration: none;
+    border: 1px solid blue;
+    background: white;
+    transition: transform 1s;
+}
+#menu1 a:hover {
+    transform: scale(1.2) skew(-7deg);
+}
+
+#menu2 {
+    display: flex;
+}
+
+#menu2 a {
+    padding: 15px;
+    margin: 3px;
+    color: blue;
+    text-decoration: none;
+    border: 1px solid blue;
+    background: white;
+    transition: transform .3s;
+    transform: skew(-7deg);
+}
+
+#menu2 a:hover
+ {
+    transform: skew(-7deg) scale(1.3);
+    z-index: 1;
+}
+
+#wrapper1 {
+    width: 300px;
+    margin: 30px auto;
+    text-align: justify;
+    font: 17px / 1.3 Arial;
+    hyphens: auto;
+}
+#contus {
+    position: fixed;
+    top: 250px;
+    right: 0;
+    padding: 10px 30px;
+    border: 1px solid gray;
+    background: white;
+    text-decoration: none;
+    color: blue;
+    font: 19px Arial;
+    transform: rotate(90deg);
+    transform-origin: top right;
+}
+#contus:hover{
+    border-color: black;
+}
+
+
+#wrapper2 {
+    width: 300px;
+    margin: 30px auto;
+    text-align: justify;
+    font: 17px / 1.3 Arial;
+    hyphens: auto;
+    transform: skew(3deg);
+}
+
+
+
+
+
+
+#orig1 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right bottom;
+}
+body:hover #orig1{
+    transform: rotate(45deg);
+}
+
+#orig2 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: left bottom;
+}
+body:hover #orig2 {
+    transform: rotate(45deg);
+}
+
+#orig3 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: center center;
+}
+body:hover #orig3 {
+    transform: rotate(45deg);
+}
+
+#orig4 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: top right;
+}
+body:hover #orig4{
+    transform: rotate(45deg);
+}
+
+#orig5 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right bottom;
+}
+body:hover #orig5{
+    transform: scale(1.5);
+}
+
+#orig6 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right top;
+}
+body:hover #orig6{
+    transform: scale(1.5);
+}
+
+#orig7 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right bottom;
+}
+body:hover #orig7{
+    transform: skew(45deg);
+}
+
+
+#orig8 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: right top;
+}
+body:hover #orig8{
+    transform: skew(45deg);
+}
+
+#orig9 {
+    width: 100px;
+    height: 100px;
+    border: 1px solid red;
+    transition: transform 1s ease;
+    transform-origin: left bottom;
+}
+body:hover #orig9{
+    transform: skew(45deg);
+}
+
+#wrapper5 {
+    position: relative;
+    margin: 0 auto;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 1px solid red;
+}
+
+#orig10 {
+    position: absolute;
+    top: 75px;
+    left: 150%;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 1px solid red;
+    transform-origin: -200px center;
+    animation: anim10 8s linear infinite, anim20 8s linear infinite;
+}
+
+@keyframes anim10{
+    0% {
+    transform: rotate(0deg);
+}
+100% {
+    transform: rotate(360deg);
+}
+}
+
+@keyframes anim20{
+  0% {
+    background: white;
+}
+50% {
+    background: red;
+}
+100% {
+    background: white;
+}
+}

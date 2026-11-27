@@ -1,0 +1,185 @@
+.red{
+    border: 1px solid red;
+}
+.size{
+    height: 30px;
+    width: 150px;
+}
+
+.size1{
+    height: 30px;
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+.red1{
+    color: red;
+}
+
+.textarea {
+    width: 300px;
+    height: 200px;
+}
+.textarea1 {
+    width: 300px;
+    height: 200px;
+    padding: 20px;
+}
+
+.input5, .textarea5 {
+    width: 300px;
+    padding: 10px;
+    display: block;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-family: Arial;
+}
+#size{
+    height: 200px;
+}
+	
+.textarea2 {
+    width: 200px;
+    height: 100px;
+    resize: horizontal;
+}
+
+.textarea3 {
+    width: 200px;
+    height: 100px;
+    resize: vertical;
+}
+
+.textarea4{
+    width: 200px;
+    height: 100px;
+    resize: none;
+}
+
+.textarea6{
+    resize: both;
+    min-height: 100px;
+    max-height: 300px;
+    min-width: 200px;
+    max-width: 400px;
+}
+
+.input {
+    width: 150px;
+    height: 30px;
+    margin-bottom: 10px;
+}
+.textarea7 {
+    width: 200px;
+    height: 100px;
+}
+
+.input2 {
+    width: 200px;
+    height: 30px;
+    padding: 5px;
+}
+
+.textarea8 {
+    width: 200px;
+    height: 100px;
+    padding: 5px;
+    color: greenyellow;
+}
+
+.input3, .textarea9 {
+    display: block;
+    width: 200px;
+    padding: 5px;
+    font-size: 16px;
+    font-family: Arial;
+    height: 30px;
+    color: greenyellow;
+}
+
+.textarea9{
+    height: 100px;
+}
+
+.input3::placeholder,
+.textarea9::placeholder{
+  color: #56b849;
+}
+
+.textarea8::placeholder{
+    color: green;
+}
+
+fieldset {
+    margin-bottom: 20px;
+}
+
+.input4{
+    width: 200px;
+    height: 50px;
+}
+
+.input6:focus {
+	outline: 1px solid red;
+}
+.input7:focus {
+	box-shadow: 0 0 3px red;
+}
+
+.ch:checked + label{
+    color: red;
+}
+
+.i:disabled {
+    border: 1px solid red;
+}
+
+
+
+
+
+
+.f {
+    margin-bottom: 25px;
+    padding: 15px 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.field {
+    margin-bottom: 15px;
+}
+
+.lab {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.int {
+    padding: 8px 12px;
+    font-size: 16px;
+    border: 1px solid #333;
+    border-radius: 4px;
+    width: 250px;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.int:focus {
+    border-color: #007bff;
+}
+
+.but {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+.but:hover {
+    background-color: #0056b3;
+}

@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Продвинутые уроки</title>
+    <link rel="stylesheet" href="advanced.css">
+</head>
+<body>
+
+    <!-- 1 -->
+    <div id="t1">
+        <h2>1. letter-spacing / word-spacing</h2>
+        <p class="s1">Дан текст для первого задания, где расстояние между буквами 1px.</p>
+        <p class="s2">Дан текст для второго задания, где расстояние между буквами 3px.</p>
+        <p class="s3">Дан текст для третьего задания, где расстояние между буквами -1px.</p>
+        <p class="s4">Дан текст для четвертого задания, где расстояние между словами 3px.</p>
+        <p class="s5">Дан текст для пятого задания, где расстояние между словами 0px.</p>
+    </div>
+
+    <!-- 2 -->
+    <div id="t2">
+        <h2>2. text-transform</h2>
+        <p class="up">Дан текст, который должен быть полностью в верхнем регистре.</p>
+        <p>Возьмите некоторые слова из этого текста в теги <span class="up">span</span>. Преобразуйте буквы этих тегов в <span class="up">верхний регистр</span>.</p>
+        <p class="cap">иванов иван иванович</p>
+    </div>
+
+    <!-- 3 -->
+    <div id="t3">
+        <h2>3. text-align-last</h2>
+        <p class="text">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse urna ante, egestas ac nibh sit amet, vehicula posuere quam. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium consequat volutpat. Integer ultricies ligula eget arcu volutpat vehicula.</p>
+    </div>
+
+    <!-- 4 -->
+    <div id="t4">
+        <h2>4. ::first-letter</h2>
+        <p>It was on the corner of the street that he noticed the first sign of something peculiar a cat reading a map. For a second, Mr. Dursley didn't realize what he had seen then he jerked his head around to look again. There was a tabby cat standing on the corner of Privet Drive, but there wasn't a map in sight. What could he have been thinking of?</p>
+        <p>Mr. Dursley blinked and stared at the cat. It stared back. As Mr. Dursley drove around the corner and up the road, he watched the cat in his mirror. It was now reading the sign that said Privet Drive — no, looking at the sign; cats couldn't read maps or signs. Mr. Dursley gave himself a little shake and put the cat out of his mind.</p>
+    </div>
+
+    <!-- 5 -->
+    <div id="t5">
+        <h2>5. ::first-line</h2>
+        <p>It was on the corner of the street that he noticed the first sign of something peculiar a cat reading a map. For a second, Mr. Dursley didn't realize what he had seen then he jerked his head around to look again. There was a tabby cat standing on the corner of Privet Drive, but there wasn't a map in sight. What could he have been thinking of?</p>
+        <p>Mr. Dursley blinked and stared at the cat. It stared back. As Mr. Dursley drove around the corner and up the road, he watched the cat in his mirror. It was now reading the sign that said Privet Drive — no, looking at the sign; cats couldn't read maps or signs.</p>
+    </div>
+
+    <!-- 6 -->
+    <div id="t6">
+        <h2>6. pre / white-space</h2>
+        <h3>Сохранение переносов</h3>
+        <div class="pre1">
+            Это текст.
+                Здесь сохранены отступы.
+            И переносы строк.
+        </div>
+        <h3>nowrap</h3>
+        <div class="pre2">
+            Очень длинный текст, который не будет помещаться в блок шириной 200px и вылезет за его правые границы.
+        </div>
+        <h3>Разница</h3>
+        <div>
+            <div class="pre">
+                pre: сохраняет    пробелы
+                и переносы строк, но не переносит длинные строки.
+            </div>
+            <div class="wrap">
+                pre-wrap: сохраняет    пробелы
+                и переносы строк, а также переносит длинные строки.
+            </div>
+            <div class="line">
+                pre-line: схлопывает    пробелы,
+                сохраняет переносы строк,
+                но переносит длинные строки.
+            </div>
+        </div>
+    </div>
+
+    <!-- 7 -->
+    <div id="t7">
+        <h2>7. tab-size</h2>
+        <h3>Табуляция по умолчанию</h3>
+        <pre class="s8">
+function hello() {
+	return "Hello, world!";
+}</pre>
+        <h3>Табуляция = 4 пробела</h3>
+        <pre class="s4">
+function hello() {
+	return "Hello, world!";
+}</pre>
+        <h3>Табуляция = 2 пробела</h3>
+        <pre class="s2">
+function hello() {
+	return "Hello, world!";
+}</pre>
+    </div>
+
+    <!-- 8 -->
+    <div id="t8">
+        <h2>8. overflow</h2>
+        <h3>Текст вылезает снизу</h3>
+        <div class="box o1">Это очень длинный текст, который не помещается в блок высотой 200px. По умолчанию свойство overflow имеет значение visible, поэтому текст просто вылезет за нижнюю границу блока. Это очень длинный текст, который не помещается в блок высотой 200px.</div>
+        <h3>Вертикальная полоса прокрутки</h3>
+        <div class="box o2">Это очень длинный текст, который не помещается в блок высотой 200px. По умолчанию свойство overflow имеет значение visible, поэтому текст просто вылезет за нижнюю границу блока. Это очень длинный текст, который не помещается в блок высотой 200px.</div>
+        <h3>Обрезка текста по вертикали</h3>
+        <div class="box o3">Это очень длинный текст, который не помещается в блок высотой 200px. По умолчанию свойство overflow имеет значение visible, поэтому текст просто вылезет за нижнюю границу блока. Это очень длинный текст, который не помещается в блок высотой 200px.</div>
+        <h3>Увеличение высоты при наведении</h3>
+        <div class="box o4">Это очень длинный текст, который не помещается в блок высотой 200px. По умолчанию свойство overflow имеет значение visible, поэтому текст просто вылезет за нижнюю границу блока. Наведите на меня!</div>
+        <h3>Картинка вылезает</h3>
+        <div class="box o5"><img src="image/img.png" alt="cat"></div>
+        <h3>Полосы прокрутки для картинки</h3>
+        <div class="box o6"><img src="image/img.png" alt="cat"></div>
+        <h3>Обрезка картинки</h3>
+        <div class="box o7"><img src="image/img.png" alt="cat"></div>
+        <h3>Обрезка по X, прокрутка по Y</h3>
+        <div class="box o8"><img src="image/img.png" alt="cat"></div>
+        <h3>Всегда вертикальная прокрутка</h3>
+        <div class="box o9">Немного текста. Немного текста. Немного текста. Немного текста. Немного текста. Немного текста. Немного текста. Немного текста. Немного текста. Немного текста. Немного текста. Немного текста. Немного текста.</div>
+    </div>
+
+    <!-- 9 -->
+    <div id="t9">
+        <h2>9. text-overflow</h2>
+        <h3>Текст вылезает</h3>
+        <div class="box o1">Это очень длинный текст, который не помещается в блок шириной 200px и вылезает за его правые границы.</div>
+        <h3>Горизонтальная прокрутка</h3>
+        <div class="box o2">Это очень длинный текст, который не помещается в блок шириной 200px и вылезает за его правые границы.</div>
+        <h3>Обрезка текста</h3>
+        <div class="box o3">Это очень длинный текст, который не помещается в блок шириной 200px и вылезает за его правые границы.</div>
+        <h3>Троеточие в конце</h3>
+        <div class="box o4">Это очень длинный текст, который не помещается в блок шириной 200px и вылезает за его правые границы.</div>
+        <h3>Раскрытие при наведении</h3>
+        <div class="box o5">Это очень длинный текст, который не помещается в блок шириной 200px и вылезает за его правые границы. Наведите на меня, и я покажу весь текст!</div>
+    </div>
+
+    <!-- 10 -->
+    <div id="t10">
+        <h2>10. word-break / overflow-wrap</h2>
+        <h3>Обычное поведение</h3>
+        <div class="box b1">Длинное слово: <span>Supercalifragilisticexpialidocious</span></div>
+        <h3>word-break: break-all</h3>
+        <div class="box b2">Длинное слово: <span>Supercalifragilisticexpialidocious</span></div>
+        <h3>overflow-wrap: break-word</h3>
+        <div class="box b3">Длинное слово: <span>Supercalifragilisticexpialidocious</span></div>
+        <h3>overflow-wrap: anywhere</h3>
+        <div class="box b4">Длинное слово: <span>Supercalifragilisticexpialidocious</span></div>
+    </div>
+
+    <!-- 11 -->
+    <div id="t11" lang="ru">
+        <h2>11. hyphens / wbr</h2>
+        <h3>hyphens: auto</h3>
+        <div class="box">Автоматическая расстановка переносов в CSS работает с помощью свойства hyphens. Для того чтобы оно заработало, необходимо указать правильный язык документа или конкретного элемента с помощью атрибута lang.</div>
+        <h3>Тег &lt;wbr&gt;</h3>
+        <div class="box wbr">Это очень длинное слово с ручным указанием места для переноса: <span>супер<wbr>кали<wbr>фраджилистик<wbr>экспиалидоциоз</span>.</div>
+    </div>
+
+    <!-- 12 -->
+    <div id="t12">
+        <h2>12. text-decoration</h2>
+        <p class="td1">Волнистая линия</p>
+        <p class="td2">Точечная линия</p>
+        <p class="td3">Пунктирная линия</p>
+        <p class="td4">Двойная линия</p>
+    </div>
+
+    <!-- 13 -->
+    <div id="t13">
+        <h2>13. column-count / width / rule</h2>
+        <h3>Ширина 80%, колонки по 300px</h3>
+        <div class="box c1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse urna ante, egestas ac nibh sit amet, vehicula posuere quam. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium consequat volutpat. Integer ultricies ligula eget arcu volutpat vehicula. Sed et congue nisi, ac cursus ex. Duis tempus arcu magna, quis auctor odio congue in. Duis nunc leo.</div>
+        <h3>Ширина 1000px, 4 колонки</h3>
+        <div class="box c2">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse urna ante, egestas ac nibh sit amet, vehicula posuere quam. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium consequat volutpat. Integer ultricies ligula eget arcu volutpat vehicula. Sed et congue nisi, ac cursus ex. Duis tempus arcu magna, quis auctor odio congue in. Duis nunc leo.</div>
+        <h3>Расстояние между колонками 30px</h3>
+        <div class="box c3">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse urna ante, egestas ac nibh sit amet, vehicula posuere quam. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium consequat volutpat. Integer ultricies ligula eget arcu volutpat vehicula. Sed et congue nisi, ac cursus ex. Duis tempus arcu magna, quis auctor odio congue in. Duis nunc leo.</div>
+        <h3>Пунктирная граница</h3>
+        <div class="box c4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse urna ante, egestas ac nibh sit amet, vehicula posuere quam. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur pretium consequat volutpat. Integer ultricies ligula eget arcu volutpat vehicula. Sed et congue nisi, ac cursus ex. Duis tempus arcu magna, quis auctor odio congue in. Duis nunc leo.</div>
+    </div>
+
+    <!-- 14 -->
+    <div id="t14">
+        <h2>14. user-select</h2>
+        <h3>Текст нельзя скопировать</h3>
+        <p class="us1">Дан текст. Сделайте так, чтобы его нельзя было копировать. Попробуйте выделить этот текст мышкой.</p>
+        <h3>Номера абзацев не копируются</h3>
+        <p class="us2"><span class="num">1. </span>Даны абзацы. В начале каждого абзаца вручную поставьте его номер. Сделайте так, чтобы номера абзацев не копировались. Попробуйте выделить этот текст, номер не выделится.</p>
+        <p class="us2"><span class="num">2. </span>Второй абзац текста. Номер этого абзаца не будет выделяться и копироваться вместе с текстом.</p>
+    </div>
+
+    <!-- 15 -->
+    <div id="t15">
+        <h2>15. pointer-events</h2>
+        <button class="btn">Обычная кнопка</button>
+        <button class="btn dis">Неактивная кнопка</button>
+    </div>
+
+    <!-- 16 -->
+    <div id="t16">
+        <h2>16. cursor</h2>
+        <a href="https://example.com" class="link1">Ссылка не реагирует на мышь</a><br><br>
+        <a class="link2">Курсор запрещенный при наведении</a>
+    </div>
+
+    <!-- 17 -->
+    <div id="t17">
+        <h2>17. ::selection</h2>
+        <p>It was on the corner of the street that he noticed the first sign of something peculiar a cat reading a map. For a second, Mr. Dursley didn't realize what he had seen then he jerked his head around to look again. There was a tabby cat standing on the corner of Privet Drive, but there wasn't a map in sight. What could he have been thinking of?</p>
+    </div>
+
+    <!-- 18 -->
+    <div id="t18">
+        <h2>18. border-collapse</h2>
+        <table class="tbl">
+            <tr><td>cell 1</td><td>cell 2</td><td>cell 3</td></tr>
+            <tr><td>cell 4</td><td>cell 5</td><td>cell 6</td></tr>
+            <tr><td>cell 7</td><td>cell 8</td><td>cell 9</td></tr>
+        </table>
+    </div>
+
+    <!-- 19 -->
+    <div id="t19">
+        <h2>19. border-spacing</h2>
+        <table class="tbl ts1">
+            <tr><td>cell 1</td><td>cell 2</td><td>cell 3</td></tr>
+            <tr><td>cell 4</td><td>cell 5</td><td>cell 6</td></tr>
+            <tr><td>cell 7</td><td>cell 8</td><td>cell 9</td></tr>
+        </table>
+        <table class="tbl ts2">
+            <tr><td>cell 1</td><td>cell 2</td><td>cell 3</td></tr>
+            <tr><td>cell 4</td><td>cell 5</td><td>cell 6</td></tr>
+            <tr><td>cell 7</td><td>cell 8</td><td>cell 9</td></tr>
+        </table>
+        <table class="tbl ts3">
+            <tr><td>cell 1</td><td>cell 2</td><td>cell 3</td></tr>
+            <tr><td>cell 4</td><td>cell 5</td><td>cell 6</td></tr>
+            <tr><td>cell 7</td><td>cell 8</td><td>cell 9</td></tr>
+        </table>
+    </div>
+
+    <!-- 20 -->
+    <div id="t20">
+        <h2>20. empty-cells</h2>
+        <table class="tbl">
+            <tr><td>cell 1</td><td></td><td>cell 3</td></tr>
+            <tr><td>cell 4</td><td>cell 5</td><td>cell 6</td></tr>
+            <tr><td></td><td>cell 8</td><td></td></tr>
+        </table>
+    </div>
+
+    <!-- 21 -->
+    <div id="t21">
+        <h2>21. vertical-align</h2>
+        <table class="tbl va1"><tr><td>top</td><td>top</td><td>top</td></tr></table>
+        <table class="tbl va2"><tr><td>middle</td><td>middle</td><td>middle</td></tr></table>
+        <table class="tbl va3"><tr><td>bottom</td><td>bottom</td><td>bottom</td></tr></table>
+        <table class="tbl va4"><tr><td>baseline</td><td>baseline</td><td>baseline</td></tr></table>
+        <table class="tbl va5"><tr><td>text-bottom</td><td>text-bottom</td><td>text-bottom</td></tr></table>
+    </div>
+
+    <!-- 22 -->
+    <div id="t22">
+        <h2>22. table-layout</h2>
+        <h3>auto</h3>
+        <table class="tbl auto"><tr><td>Короткий</td><td>Очень длинный текст без пробелов, который сильно растянет эту колонку: Supercalifragilisticexpialidocious</td><td>Короткий</td></tr></table>
+        <h3>fixed</h3>
+        <table class="tbl fixed"><tr><td>Короткий</td><td>Очень длинный текст без пробелов, который сильно растянет эту колонку: Supercalifragilisticexpialidocious</td><td>Короткий</td></tr></table>
+    </div>
+
+    <!-- 23 -->
+    <div id="t23">
+        <h2>23. ::after / ::before</h2>
+        <ul class="list">
+            <li>Первый элемент списка</li>
+            <li>Второй элемент списка</li>
+            <li>Третий элемент списка</li>
+        </ul>
+        <p class="text">Дан текст с <span>тегами span</span>. Сделайте каждому тегу <span>псевдоэлемент</span> в виде квадратика.</p>
+    </div>
+
+    <!-- 24 -->
+    <div id="t24">
+        <h2>24. counter-increment / counter-reset</h2>
+        <div class="c1">
+            <h3>Первый заголовок</h3>
+            <h3>Второй заголовок</h3>
+            <h3>Третий заголовок</h3>
+        </div>
+        <div class="c2">
+            <h3>Первый заголовок</h3>
+            <h3>Второй заголовок</h3>
+            <h3>Третий заголовок</h3>
+        </div>
+    </div>
+
+    <!-- 25 -->
+    <div id="t25">
+        <h2>25. attr</h2>
+        <p class="text">Наведите на <a href="https://example.com/page1">первую ссылку</a> или на <a href="https://example.com/page2">вторую ссылку</a>.</p>
+    </div>
+
+    <!-- 26 -->
+    <div id="t26">
+        <h2>26. calc</h2>
+        <div class="box c1">Блок 1 (calc 100% - 100px)</div>
+        <div class="box c2">Блок 2 (calc 50% + 200px)</div>
+    </div>
+
+    <!-- 27 -->
+    <div id="t27">
+        <h2>27. min / max</h2>
+        <div class="box m1">Блок 1 (max 300px, 50%)</div>
+        <div class="box m2">Блок 2 (min 400px, 30%)</div>
+    </div>
+
+</body>
+</html>

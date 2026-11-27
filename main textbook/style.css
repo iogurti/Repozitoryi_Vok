@@ -1,0 +1,228 @@
+body{
+background-image: url(image/bgimg.jpg);
+font-family: Lorem;
+}
+
+.text_o{
+    color: rgb(200, 187, 170);
+    text-align: left;
+}
+
+.text_t{
+   color: rgb(215, 185, 148);
+   text-align: right; 
+}
+
+.text_fr{
+    color: rgb(185, 171, 151);
+    text-align: center;
+}
+
+.text_fo{
+    color: rgb(201, 173, 81);
+    text-align: justify;
+}
+
+.text_f{
+    color: burlywood;
+    text-align: start;
+}
+
+li::marker {
+  content: "★";
+  color: gold;
+}
+li{
+    color: rgb(149, 126, 95);
+}
+
+p{
+    color: rgb(149, 126, 95);
+}
+
+h1{
+    color: rgb(121, 101, 74);
+}
+h2{
+    color: rgb(141, 118, 89);
+}
+
+table{
+    color: rgb(149, 126, 95);
+}
+
+#large_matryoshka{
+    border: 2px solid rgb(211, 84, 84);
+    
+}
+#medium_matryoshka{
+    border: 3px dashed rgb(181, 84, 211);
+    margin: 50px;
+    background-color: aliceblue;   
+}
+#little_matryoshka{
+    border: 5px double aquamarine;
+    margin: 30px;
+    padding: 10px;
+}
+
+#text{
+    align-items: center;
+}
+
+#span1 {
+    color: darkgoldenrod;
+    border: 1px dotted rgb(125, 127, 90);
+    margin: 2px;
+    padding: 5px;
+}
+
+#span2 {
+    color:darkkhaki;
+    border: 1px dotted rgb(125, 127, 90);
+    padding: 5px;
+    margin: 2px;
+}
+
+#span3 {
+    color:goldenrod;
+    border: 1px dotted rgb(125, 127, 90);
+    padding: 5px;
+    margin: 2px;
+}
+
+footer{
+    margin: 30px;
+}
+
+.cont{
+    border: 1px solid rgb(211, 75, 102);
+    display: block;
+    margin: 10px;
+    padding: 5px;
+}
+
+.ch{
+    border: 1px solid rgb(82, 107, 175);
+    display: inline;
+    color: rgb(127, 255, 189);
+    margin: 10px;
+    padding: 2px;}
+
+conteiner{
+    background-color: cadetblue;
+    border: 2px solid rgb(80, 132, 134);
+    display: flex;
+    margin: 5px;
+}
+
+.yellow{
+    background-color: rgb(231, 231, 13);
+    border: 2px solid rgb(134, 133, 80);
+    padding: 10px;
+    margin: 2px;
+}
+
+.pink{
+    background-color: pink;
+    border: 2px solid rgb(134, 80, 124);
+    padding: 10px;
+    margin: 2px;
+}
+
+.green{
+    background-color: green;
+    border: 2px solid rgb(80, 134, 104);
+    padding: 10px;
+    margin: 2px;
+}
+
+.pink_1{
+    background-color: pink;
+    border: 2px solid rgb(134, 80, 124);
+    padding: 5px;
+    margin: 2px;
+}
+.pink_2{
+    background-color: pink;
+    border: 2px solid rgb(134, 80, 124);
+    padding: 10px 5px 10px 5px;
+    margin: 2px;
+}
+.pink_3{
+    background-color: pink;
+    border: 2px solid rgb(134, 80, 124);
+    padding: 20px 5px 20px 5px;
+    margin: 2px;
+}
+#start{
+    justify-content: flex-start;
+    width: 200px;
+}
+
+#end{
+    justify-content: flex-end;
+    width: 200px;
+}
+
+#centre{
+    justify-content: center;
+    width: 200px;
+}
+#space-around{
+    justify-content: space-around;
+    width: 200px;
+}
+#space-between{
+    justify-content: space-between;
+    width: 200px;
+}
+#space-evenly{
+    justify-content: space-evenly;
+    width: 200px;
+}
+
+#row{
+    display: inline-flex;
+    flex-direction: row;
+}
+#row-reverse{
+    display: inline-flex;
+    flex-direction: row-reverse;
+}
+#column{
+    display: inline-flex;
+    flex-direction: column;
+}
+#column-reverse{
+    display: inline-flex;
+    flex-direction: column-reverse;
+}
+
+#strech{
+    display: flex;
+    align-items: stretch;
+    width: 100px;
+    height: 100px;
+}
+
+#flex-start{
+    display: flex;
+    align-items: flex-start;
+    width: 100px;
+    height: 100px;
+}
+
+#flex-end{
+    display: flex;
+    align-items: flex-end;
+    width: 100px;
+    height: 100px;
+}
+
+#center{
+    display: flex;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+}
