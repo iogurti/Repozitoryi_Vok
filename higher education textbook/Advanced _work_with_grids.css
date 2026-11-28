@@ -1,0 +1,1157 @@
+#parent106 {
+	display: grid;
+	grid-template-columns: 50px 50px 50px;
+	grid-template-rows: 50px 50px 50px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 400px;
+	height: 400px;
+}
+#parent106 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent106 #elem1 {
+	grid-row: 1 / 2;
+	grid-column: 1 / 2;
+}
+#parent106 #elem2 {
+	grid-row: 2 / 3;
+	grid-column: 2 / 3;
+}
+#parent106 #elem3 {
+	grid-row: 3 / 4;
+	grid-column: 3 / 4;
+}
+#parent106 #elem4 {
+	grid-row: 4 / 5;
+	grid-column: 4 / 5;
+}
+
+#parent106 #elem5{
+    grid-row: 5 / 6;
+	grid-column: 5 / 6;
+}
+#parent106 #elem6{
+    grid-row: 6 / 7;
+	grid-column: 6 / 7;
+}
+
+#parent107 {
+	display: grid;
+	grid-template-columns: 50px 50px 50px;
+	grid-template-rows: 50px 50px 50px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 400px;
+	height: 400px;
+
+    grid-auto-columns: 42px;
+	grid-auto-rows: 42px;
+}
+
+#parent107 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent107 #elem1 {
+	grid-row: 1 / 2;
+	grid-column: 1 / 2;
+}
+#parent107 #elem2 {
+	grid-row: 2 / 3;
+	grid-column: 2 / 3;
+}
+#parent107 #elem3 {
+	grid-row: 3 / 4;
+	grid-column: 3 / 4;
+}
+#parent107 #elem4 {
+	grid-row: 4 / 5;
+	grid-column: 4 / 5;
+}
+
+#parent107 #elem5{
+    grid-row: 5 / 6;
+	grid-column: 5 / 6;
+}
+#parent107 #elem6{
+    grid-row: 6 / 7;
+	grid-column: 6 / 7;
+}
+#parent107 #elem7 {
+	grid-row: 7 / 8;
+	grid-column: 7 / 8;
+}
+
+#parent107 #elem8{
+    grid-row: 8 / 9;
+	grid-column: 8 / 9;
+}
+#parent107 #elem9{
+    grid-row: 9 /10 ;
+	grid-column: 9/ 10;
+}
+
+
+
+#parent108 {
+	display: grid;
+	justify-content: start;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent108 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1082 {
+	display: grid;
+	justify-content: center;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1082 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1083 {
+	display: grid;
+	justify-content: end;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1083 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+#parent109 {
+	display: grid;
+	align-content: start;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent109 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1092 {
+	display: grid;
+	align-content: center;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1092 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1093 {
+	display: grid;
+	align-content: end;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1093 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+#parent110 {
+	display: grid;
+	justify-content: start;
+	grid-template-columns: 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+
+    justify-content: flex-start;
+	align-content: center;
+}
+#parent110 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1102 {
+	display: grid;
+	justify-content: center;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+
+    justify-content:center;
+	align-content: flex-end;
+}
+#parent1102 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1103 {
+	display: grid;
+	justify-content: end;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+    justify-content:flex-end;
+	align-content: center;
+}
+#parent1103 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+
+#parent111 {
+	display: grid;
+	justify-items: start;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	height: 200px;
+	width: 400px;
+	border: 2px solid #696989;
+}
+#parent111 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1112 {
+	display: grid;
+	justify-items: center;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1112 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1113 {
+	display: grid;
+	justify-items: end;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1113 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+
+
+#parent112 {
+	display: grid;
+	align-items: flex-start;
+	grid-template-columns: 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent112 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1122 {
+	display: grid;
+	align-items: center;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1122 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1123 {
+	display: grid;
+	align-items: flex-end;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1123 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+#parent113 {
+	display: grid;
+	justify-items: start;
+	align-items: center;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 300px;
+	width: 200px;
+}
+#parent113 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1132 {
+	display: grid;
+	justify-items: center;
+	align-items: start;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1132 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1133 {
+	display: grid;
+	justify-items: end;
+	align-items: center;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1133 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent114 {
+	display: grid;
+	place-items: center start;
+	grid-template-columns: 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent114 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1142 {
+	display: grid;
+	place-items: center center;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1142 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1143 {
+	display: grid;
+	place-items: start end;
+	grid-template-columns: 100px 100px 100px;
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1143 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent115 {
+	display: grid;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent115 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent115 #elem1 {
+	justify-self: start;
+}
+
+#parent1152 {
+	display: grid;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1152 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1152 #elem1 {
+	justify-self: center;
+}
+#parent1153 {
+	display: grid;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1153 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1153 #elem1 {
+	justify-self: end;
+}
+
+
+
+#parent116 {
+	display: grid;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent116 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent116 #elem1 {
+	align-self: start;
+}
+
+#parent1162 {
+	display: grid;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1162 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1162 #elem1 {
+	align-self: center;
+}
+#parent1163 {
+	display: grid;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1163 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1163 #elem1 {
+	align-self: end;
+}
+#parent1163 #elem2 {
+	align-self: start;
+}
+
+
+
+
+
+#parent117 {
+	display: grid;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent117 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent117 #elem1 {
+	justify-self: start;
+    align-self: center;
+}
+
+#parent1172 {
+	display: grid;
+	grid-template-columns: 100px 100px ;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1172 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1172 #elem1 {
+	justify-self: center;
+    align-self: end;
+}
+
+#parent1173 {
+	display: grid;
+grid-template-columns: 100px 100px ;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1173 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1173 #elem1 {
+	justify-self: end;
+    align-self: center;
+}
+
+#parent1174 {
+	display: grid;
+grid-template-columns: 100px 100px ;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1174 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1174 #elem1 {
+	justify-self: start;
+    align-self: start;
+}
+#parent1174 #elem2 {
+	justify-self: end;
+    align-self: center;
+}
+
+
+
+
+#parent118 {
+	display: grid;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent118 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent118 #elem1 {
+	place-self: center start;
+}
+
+#parent1182 {
+	display: grid;
+	grid-template-columns: 100px 100px;
+	grid-template-rows: repeat(3, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1182 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1182 #elem1 {
+	place-self: center end;
+}
+
+#parent1183 {
+	display: grid;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1183 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1183 #elem1 {
+	place-self: end center;
+}
+
+#parent1184 {
+	display: grid;
+	grid-template-columns: 100px 100px 100px;
+	grid-template-rows: repeat(2, 1fr);
+	grid-gap: 10px;
+	padding: 10px;
+	border: 2px solid #696989;
+	height: 200px;
+	width: 400px;
+}
+#parent1184 > div {
+	grid-gap: 10px;
+	padding: 10px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+#parent1184 #elem1 {
+	place-self: end start;
+}
+#parent1184 #elem2 {
+	place-self: start center;
+}
+
+
+
+
+#parent119 {
+	display: grid;
+	grid: repeat(6, 1fr) / repeat(6, 1fr);
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 400px;
+	height: 300px;
+}
+#parent119 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent119 #elem1 {
+	background-color: pink;
+    order: 2;
+
+    grid-column: 3 / 8;
+	grid-row: 1 / 4;
+}
+#parent119 #elem2 {
+	background-color: orange;
+    order: 3;
+
+    grid-column: 2 / 5;
+	grid-row: 3 / 6;
+}
+#parent119 #elem3 {
+	background-color: green;
+    order: 1;
+
+    grid-column: 1 / 4;
+	grid-row: 2 / 4;
+}
+#parent119 #elem4 {
+	background-color: lightblue;
+    order: 4;
+
+    grid-column: 4 / 6;
+	grid-row: 2 / 7;
+}
+
+
+
+#parent1192 {
+	display: grid;
+	grid: repeat(6, 1fr) / repeat(6, 1fr);
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 400px;
+	height: 300px;
+}
+#parent1192 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent1192 #elem1 {
+	background-color: pink;
+    z-index: 2;
+    grid-column: 3 / 8;
+	grid-row: 1 / 4;
+}
+#parent1192 #elem2 {
+	background-color: orange;
+    z-index: 3;
+    grid-column: 2 / 5;
+	grid-row: 3 / 6;
+}
+#parent1192 #elem3 {
+	background-color: green;
+    z-index: 1;
+
+    grid-column: 1 / 4;
+	grid-row: 2 / 4;
+}
+#parent1192 #elem4 {
+	background-color: lightblue;
+    z-index: 4;
+
+    grid-column: 4 / 6;
+	grid-row: 2 / 7;
+}
+
+
+#parent1193 {
+	display: grid;
+	grid: repeat(6, 1fr) / repeat(6, 1fr);
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 400px;
+	height: 300px;
+}
+#parent1193 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent1193 #elem1 {
+	background-color: pink;
+    order: 1;
+
+    grid-column: 2 / 6;
+    grid-row: 2 / 7;
+}
+#parent1193 #elem2 {
+	background-color: orange;
+    order: 4;
+
+    grid-column: 4 / 7;
+    grid-row: 3 / 5;
+}
+#parent1193 #elem3 {
+	background-color: green;
+    order: 3;
+
+    grid-column: 3 / 5;
+    grid-row: 1 / 6;
+}
+#parent1193 #elem4 {
+	background-color: lightblue;
+    order: 2;
+
+    grid-column: 1 / 5;
+    grid-row: 4 / 5;
+}
+
+#parent1194 {
+	display: grid;
+	grid: repeat(6, 1fr) / repeat(6, 1fr);
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 400px;
+	height: 300px;
+}
+#parent1194 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent1194 #elem1 {
+	background-color: pink;
+    z-index: 1;
+
+    grid-column: 2 / 6;
+    grid-row: 2 / 7;
+}
+#parent1194 #elem2 {
+	background-color: orange;
+    z-index: 4;
+
+    grid-column: 4 / 7;
+    grid-row: 3 / 5;
+}
+#parent1194 #elem3 {
+	background-color: green;
+    z-index: 3;
+
+    grid-column: 3 / 5;
+    grid-row: 1 / 6;
+}
+#parent1194 #elem4 {
+	background-color: lightblue;
+    z-index: 2;
+
+    grid-column: 1 / 5;
+    grid-row: 4 / 5;
+}
+
+#parent120 {
+	display: grid;
+	grid-template: 1fr 1fr 1fr/ 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 400px;
+}
+#parent120 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent120 #elem2 {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+}
+#elem2 > div {
+	grid-gap: 5px;
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+#parent1202 {
+	display: grid;
+	grid-template: 1fr 1fr 1fr/ 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 400px;
+}
+#parent1202 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent1202 #elem2 {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+}
+#elem2 > div {
+	grid-gap: 5px;
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+#parent1203 {
+	display: grid;
+	grid-template: 1fr 1fr 1fr/ 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 600px;
+}
+#parent1203 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent1203 #elem1_3 {
+	display: grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+}
+#elem1_3 > div {
+	grid-gap: 5px;
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+#parent121 {
+	display: grid;
+	grid-template: 1fr 1fr / 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 400px;
+}
+#parent121 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent121 #elem3 {
+	display: subgrid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 5px;
+}
+#elem3 > div {
+	grid-gap: 5px;
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+#parent1212 {
+	display: grid;
+	grid-template: 1fr 1fr / 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 400px;
+}
+#parent1212 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent1212 #elem3 {
+	display: subgrid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 5px;
+}
+#elem3 > div {
+	grid-gap: 5px;
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+#parent1213 {
+	display: grid;
+	grid-template: 1fr 1fr / 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 10px;
+	width: 600px;
+	height: 400px;
+}
+#parent1213 > div {
+	padding: 10px;
+	border: 1px solid #696989;
+}
+#parent1213 #elem2_5 {
+	display: subgrid;
+	grid-template-columns: 1fr 1fr;
+	grid-template-rows: 1fr 1fr;
+	grid-gap: 5px;
+	border: 2px solid #696989;
+	padding: 5px;
+}
+#elem2_5 > div {
+	grid-gap: 5px;
+	padding: 6px;
+	box-sizing: border-box;
+	border: 1px solid #696989;
+}
+
+
+#parent122 {
+    display: grid;
+    grid: repeat(6, 1fr) / 1fr 1fr;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 600px;
+    height: 400px;
+}
+
+#parent122 > div {
+    padding: 10px;
+    border: 1px solid #696989;
+}
+
+#parent1222 {
+    display: grid;
+    grid: repeat(2, 1fr) 2fr 3fr / 1fr 2fr 3fr;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 600px;
+    height: 400px;
+}
+#parent1222 > div {
+    padding: 10px;
+    border: 1px solid #696989;
+}
+
+#parent1223 {
+    display: grid;
+    grid: 1fr 1fr 2fr / 4fr 1fr 2fr 1fr;
+    border: 2px solid #696989;
+    padding: 10px;
+    width: 600px;
+    height: 400px;
+}
+
+#parent1223 > div {
+    padding: 10px;
+    border: 1px solid #696989;
+}
+
+
