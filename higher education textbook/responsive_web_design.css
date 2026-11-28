@@ -1,0 +1,167 @@
+@media (max-width: 800px) {
+	p {
+		font-size: 20px;
+	}
+}
+
+@media (min-width: 800px) {
+	p {
+		font-size: 30px;
+	}
+}
+
+
+@media (max-width: 500px) {
+	p {
+		font-size: 15px;
+	}
+}
+@media (min-width: 500px) and (max-width: 900px) {
+	p {
+		font-size: 20px;
+	}
+}
+@media (min-width: 900px) {
+	p {
+		font-size: 30px;
+	}
+}
+
+
+
+.parent {
+    display: flex;
+    width: 90%;
+    margin: 50px auto;
+}
+
+.child {
+	box-sizing: border-box;
+	padding: 20px;
+	border: 1px solid green;
+}
+
+@media (min-width: 500px) {
+    .parent {
+        justify-content: space-between;
+    }
+    .child1 {
+        width: 69%;
+    }
+    .child2 {
+        width: 30%;
+    }
+}
+
+@media (min-width: 500px) {
+    .parent1 {
+        justify-content: space-between;
+    }
+    .child3 {
+        width: 59%;
+    }
+    .child4 {
+        width: 20%;
+    }
+    .child5 {
+        width: 20%;
+    }
+}
+
+@media (min-width: 900px) {
+    .parent {
+        justify-content: space-between;
+    }
+    .child6 {
+        width: 58%;
+    }
+    .child7 {
+        width: 20%;
+    }
+    .child8 {
+        width: 20%;
+    }
+}
+
+@media (min-width: 500px) and (max-width: 900px) {
+    .parent {
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    .child6 {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .child6 {
+        width: 49.2%;
+    }
+    .child8 {
+        width: 49.2%;
+    }
+}
+
+
+
+@media (min-width: 900px) {
+    .parent {
+        justify-content: space-between;
+    }
+    .child9 {
+        width: 20%;
+    }
+    .child10 {
+        width: 58%;
+    }
+    .child11 {
+        width: 20%;
+    }
+    
+}
+
+@media (min-width: 500px) and (max-width: 900px) {
+    .parent {
+        justify-content: space-between;
+        flex-wrap: wrap;
+    }
+    .child9 {
+        width: 49.2%;
+        order: 2;
+    }
+    .child10 {
+        order: 1;
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .child11 {
+        order: 3;
+        width: 49.2%;
+    }
+}
+
+
+
+
+
+h1 {
+	font-size: 2rem; /* соответствует 24px */
+}
+h2{
+    font-size: 1.5rem;
+}
+p {
+	font-size: 1rem; /* соответствует 16px */
+	margin: 2rem;    /* соответствует 32px */
+}
+
+
+@media (min-width: 300px) and (max-width: 900px) {
+	html{
+        font-size: 16px;
+    }
+}
+
+@media (min-width: 900px) {
+	html{
+        font-size: 20px;
+    }
+}
